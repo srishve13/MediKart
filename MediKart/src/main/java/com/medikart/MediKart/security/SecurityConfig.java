@@ -45,6 +45,7 @@ public class SecurityConfig {
 
         configuration.setAllowCredentials(true);
         configuration.addAllowedOrigin("https://medi-kart-one.vercel.app");
+        configuration.addAllowedOrigin("http://localhost:3000");
         configuration.addAllowedHeader("*");
         configuration.addAllowedMethod("*");
 
